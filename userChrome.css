@@ -34,6 +34,7 @@ user_pref("userChrome.icon.1-25px_stroke",  true);
 		}
 		#personal-toolbar-empty-description, toolbarbutton.bookmark-item:not(.subviewbutton) {
 			padding: var(--bookmark-block-padding) 2px !important;
+			margin-inline: 0px !important;
 		}
 	}
 }
@@ -65,6 +66,7 @@ user_pref("userChrome.icon.1-25px_stroke",  true);
 	width: 10px !important;
 	margin: 0px !important;
 	padding: 0px !important;
+	display: block !important;
 }
 .button-background {
 	&[type~="icon"]:not(.labelled), &:not(.labelled):has(img) {
