@@ -78,6 +78,9 @@ about:support → Application Basics → Profile Folder
 ### URL bar calculator
 `browser.urlbar.suggest.calculator`	true
 
+### Disable skeleton UI (Windows only)
+`browser.startup.preXulSkeletonUI` false
+
 ### Disable Windows 10/11 efficiency mode
 `dom.ipc.processPriorityManager.backgroundUsesEcoQoS` false
 
