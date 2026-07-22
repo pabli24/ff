@@ -50,6 +50,7 @@ about:support → Application Basics → Profile Folder
 
 ### Disable "Menu Bar" on Alt
 `ui.key.menuAccessKeyFocuses` false
+`ui.key.menuAccessKey` 0
 
 ### Disable Quick Find hotkey (`/` and `’` keys)
 `accessibility.typeaheadfind.manual` false
