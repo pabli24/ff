@@ -11,6 +11,11 @@ user_pref("userChrome.icon.1-25px_stroke",  true);
 */
 @import url("css/leptonChrome.css");
 
+/* Black background before the website loads */
+:root {
+	--tabpanel-background-color: #000 !important;
+}
+
 /* Even more compact UI (about:config browser.compactmode.show true) */
 :root {
 	&[uidensity="compact"] {
@@ -32,40 +37,49 @@ user_pref("userChrome.icon.1-25px_stroke",  true);
 		.toolbarbutton-badge {
 			position: fixed !important;
 		}
-		#personal-toolbar-empty-description, toolbarbutton.bookmark-item:not(.subviewbutton) {
+		#personal-toolbar-empty-description,
+		toolbarbutton.bookmark-item:not(.subviewbutton) {
 			padding: var(--bookmark-block-padding) 2px !important;
 			margin-inline: 0px !important;
 		}
 	}
 }
+
 /* Smaller empty space for grabbing the window in the top right and left */
 .titlebar-spacer[type="pre-tabs"],
 .titlebar-spacer[type="post-tabs"] {
 	width: 10px !important;
 }
+
 /* Show X button when you hover the tab */
 .tabbrowser-tab:not([pinned]):hover {
 	.tab-close-button {
 		display: block !important;
 	}
 }
+
 /* Hide "Open" button when you right click the bookmark */
 #placesContext_open {
 	display: none !important;
 }
 
-/* Tab icon */
+/* Hide "Open All in Tabs" in bookmarks menu */
+.openintabs-menuitem, .bookmarks-actions-menuseparator {
+	display: none !important;
+}
+
+/* Tab audio icon */
 .tab-audio-button {
 	--button-size-icon-small: 10px !important;
 	--button-min-height-small: 10px !important;
 	position: absolute !important;
 	z-index: 999 !important;
-	top: 12px !important;
-	left: 12px !important;
+	top: 7px !important;
+	left: 4px !important;
 	height: 10px !important;
 	width: 10px !important;
-	margin: 0px !important;
-	padding: 0px !important;
+	margin: 0 !important;
+	padding: 4px 0 0 9px !important;
 	display: block !important;
 }
 .button-background {
@@ -90,40 +104,8 @@ button[aria-label="Unmute tab"] .button-background {
 		display: none !important;
 	}
 }
+
 /* Private browsing icon in the top right is my spacer */
 [privatebrowsingmode] .titlebar-spacer[type="post-tabs"] {
 	width: 0 !important;
-}
-
-/* Black background before the website loads */
-:root {
-	--tabpanel-background-color: #000 !important;
-}
-/* Menu, context menu black background */
-.toolbar-menupopup {
-	&, & menupopup {
-		--panel-background: #000 !important;
-	}
-}
-panel#appMenu-popup {
-	--panel-background: #000 !important;
-	--panel-padding-block: 2px !important;
-}
-menupopup#contentAreaContextMenu, menupopup#toolbar-context-menu, menupopup#tabContextMenu, menupopup#placesContext {
-	--panel-background: #000 !important;
-	--panel-padding-block: 2px !important;
-	menu, menuitem, menupopup {
-		--panel-background: #000 !important;
-		--panel-padding-block: 2px !important;
-		&:where([disabled="true"]) {
-			color: var(--panel-disabled-color);
-			text-shadow: none;
-		}
-		&:where([_moz-menuactive]:not([disabled="true"])) {
-			background-color: #222 !important;
-		}
-		&:where([_moz-menuactive="true"][disabled="true"]) {
-			background-color: #111 !important;
-		}
-	}
 }
