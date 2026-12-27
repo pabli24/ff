@@ -10,6 +10,13 @@ button#pictureInPictureToggle.pip-wrapper {
 		--in-content-page-background: #000 !important;
 		--in-content-box-background: #111 !important;
 		--newtab-background-color: #000 !important;
+		--background-color-canvas: #000 !important;
+		--card-background-color: #111 !important;
+		--border-color: hsla(0, 0%, 60%, 0.4) !important;
+		--input-border-color: hsla(0, 0%, 60%, 0.4) !important;
+		--input-background-color: #1e1e1e !important;
+		--background-color-box: #1e1e1e !important;
+		--table-row-background-color-alternate: hsl(0, 0%, 4%) !important;
 	}
 }
 @-moz-document url-prefix("about:privatebrowsing") {
