@@ -1,15 +1,5 @@
-/* https://github.com/black7375/Firefox-UI-Fix/releases Lepton.zip
-user.js
-user_pref("userChrome.icon.panel_full",     true);
-user_pref("userChrome.icon.library",        true);
-user_pref("userChrome.icon.panel",          true);
-user_pref("userChrome.icon.menu",           true);
-user_pref("userChrome.icon.context_menu",   true);
-user_pref("userChrome.icon.global_menu",    true);
-user_pref("userChrome.icon.global_menubar", true);
-user_pref("userChrome.icon.1-25px_stroke",  true);
-*/
-@import url("css/leptonChrome.css");
+/* https://github.com/emvaized/iconic-firefox */
+@import url("iconic-firefox.css");
 
 /* Black background before the website loads */
 :root {
@@ -56,6 +46,11 @@ user_pref("userChrome.icon.1-25px_stroke",  true);
 	.tab-close-button {
 		display: block !important;
 	}
+}
+
+/* Tab right click menu move mute button to the top */
+#context_toggleMuteTab {
+	order: -1;
 }
 
 /* Hide "Open" button when you right click the bookmark */
